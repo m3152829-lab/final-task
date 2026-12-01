@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header-home">
+      <div class="left-side">
+        <img src="./4lCu2zih0ca.svg" />
+        <p>Facebook Help You Connect And Share</p>
+        <p>With The Life People In your Life</p>
+      </div>
+      <div class="right-side">
+        <form>
+          <input
+            type="text"
+            placeholder="Enter address or Phone Number"
+            name="email" id="email"
+          />
+          <br />
+          <input type="password" id="pass" name="pass" placeholder="password" />
+          <br />
+          <input type="button" onclick="logIn()" value="Log In" />
+          <br />
+          <a href="#">Forget password</a>
+          <hr />
+          <a href="#">Create new account</a>
+        </form>
+      </div>
+    </header>
+    <script>
+      function logIn() {
+        let user = document.getElementById("email").value;
+        let pass = document.getElementById("pass").value;
+        if (user === "") {
+          alert("enter user name");
+        } else if (pass === "") {
+          alert("enter user password");
+        } else {
+          alert("welcome  " + user);
+        }
+      }
+    </script>
+  </body>
+</html>
